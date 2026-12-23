@@ -18,3 +18,4 @@ and make informed entrepreneurial decisions.
 
 To make business intelligence accessible to everyone,
 especially aspiring entrepreneurs in underserved communities.
+<!-- Learning Git with BIZNITI -->
